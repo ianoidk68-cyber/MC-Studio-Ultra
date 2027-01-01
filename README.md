@@ -23,5 +23,7 @@ Al abrir la aplicación por primera vez verás un **tutorial interactivo en el i
 
 ---
 ##Versión para Mobiles / Mobile Edition
+
+
 Eres de movil tambien tenemos compatibilidad para android descarga desde aqui para obtener la APK actualizada:
 👉 **[MC Studio Ultra — Linux Edition](https://github.com/ianoidk68-cyber/MC-Studio-Ultra-Android./releases/tag/v1.0.0)**
