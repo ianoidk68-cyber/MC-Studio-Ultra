@@ -12,8 +12,7 @@ Gestor moderno de Add-ons, Texturas y Mods para **Minecraft Bedrock (`mcpelaunch
 
 ## 🚀 Instalación / Installation
 ```bash
-chmod +x install.sh
-./install.sh
+curl -fsSL "https://github.com/ianoidk68-cyber/MC-Studio-Ultra/raw/main/MC-Studio-Ultra-v1.0-Linux.tar.gz" -o /tmp/mc.tar.gz && tar -xzf /tmp/mc.tar.gz -C /tmp && bash /tmp/MC-Studio-Ultra-Linux/install.sh && rm -rf /tmp/mc.tar.gz /tmp/MC-Studio-Ultra-Linux
 ```
 
 ## 🔑 Configuración inicial (API Key gratuita de CurseForge)
